@@ -390,6 +390,11 @@ data/            runtime database, backups, uploaded media (not in git)
 Credits also appear in the app under **Settings → Image credits**. Custom exercises can
 have their own image uploaded from the exercise dialog.
 
+## License
+
+The project code and documentation are released under the MIT License. See [LICENSE](LICENSE).
+This license does not replace the licenses of the images and the font listed above.
+
 ## Not built yet
 
 - Export of your own data as a download.
