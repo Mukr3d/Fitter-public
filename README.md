@@ -392,7 +392,14 @@ have their own image uploaded from the exercise dialog.
 
 ## License
 
-The project code and documentation are released under the MIT License. See [LICENSE](LICENSE).
+Copyright (C) 2026 Mukr3d.
+
+The project code and documentation are released under the GNU Affero General Public License
+version 3 (AGPL-3.0). See [LICENSE](LICENSE).
+
+If you run a changed copy as a network service, the AGPL requires you to offer its source
+code to the people who use it.
+
 This license does not replace the licenses of the images and the font listed above.
 
 ## Not built yet
