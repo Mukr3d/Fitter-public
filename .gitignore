@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+.env
+screenshots/
+*.log
+
+# Android/iOS app shell (Capacitor): build output, not source
+mobile/node_modules/
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/local.properties
+mobile/ios/App/Pods/
+mobile/ios/App/build/

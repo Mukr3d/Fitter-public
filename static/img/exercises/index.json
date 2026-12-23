@@ -1,0 +1,509 @@
+{
+ "exercises": {
+  "ab-wheel-rollout": {
+   "images": [
+    "/img/exercises/ab-wheel-rollout/0.jpg",
+    "/img/exercises/ab-wheel-rollout/1.jpg"
+   ],
+   "name": "Ab Wheel Rollout",
+   "source": "Barbell Ab Rollout - On Knees",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Ab_Rollout_-_On_Knees"
+  },
+  "back-extension": {
+   "images": [
+    "/img/exercises/back-extension/0.jpg",
+    "/img/exercises/back-extension/1.jpg"
+   ],
+   "name": "Back Extension",
+   "source": "Hyperextensions (Back Extensions)",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hyperextensions_Back_Extensions"
+  },
+  "barbell-back-squat": {
+   "images": [
+    "/img/exercises/barbell-back-squat/0.jpg",
+    "/img/exercises/barbell-back-squat/1.jpg"
+   ],
+   "name": "Barbell Back Squat",
+   "source": "Barbell Squat",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Squat"
+  },
+  "barbell-bench-press": {
+   "images": [
+    "/img/exercises/barbell-bench-press/0.jpg",
+    "/img/exercises/barbell-bench-press/1.jpg"
+   ],
+   "name": "Barbell Bench Press",
+   "source": "Barbell Bench Press - Medium Grip",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Bench_Press_-_Medium_Grip"
+  },
+  "barbell-curl": {
+   "images": [
+    "/img/exercises/barbell-curl/0.jpg",
+    "/img/exercises/barbell-curl/1.jpg"
+   ],
+   "name": "Barbell Curl",
+   "source": "Barbell Curl",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Curl"
+  },
+  "barbell-deadlift": {
+   "images": [
+    "/img/exercises/barbell-deadlift/0.jpg",
+    "/img/exercises/barbell-deadlift/1.jpg"
+   ],
+   "name": "Barbell Deadlift",
+   "source": "Barbell Deadlift",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Deadlift"
+  },
+  "barbell-row": {
+   "images": [
+    "/img/exercises/barbell-row/0.jpg",
+    "/img/exercises/barbell-row/1.jpg"
+   ],
+   "name": "Barbell Row",
+   "source": "Bent Over Barbell Row",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Bent_Over_Barbell_Row"
+  },
+  "barbell-shrug": {
+   "images": [
+    "/img/exercises/barbell-shrug/0.jpg",
+    "/img/exercises/barbell-shrug/1.jpg"
+   ],
+   "name": "Barbell Shrug",
+   "source": "Barbell Shrug",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Shrug"
+  },
+  "bulgarian-split-squat": {
+   "images": [
+    "/img/exercises/bulgarian-split-squat/0.jpg",
+    "/img/exercises/bulgarian-split-squat/1.jpg"
+   ],
+   "name": "Bulgarian Split Squat",
+   "source": "Split Squat with Dumbbells",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Split_Squat_with_Dumbbells"
+  },
+  "cable-crunch": {
+   "images": [
+    "/img/exercises/cable-crunch/0.jpg",
+    "/img/exercises/cable-crunch/1.jpg"
+   ],
+   "name": "Cable Crunch",
+   "source": "Cable Crunch",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Crunch"
+  },
+  "cable-curl": {
+   "images": [
+    "/img/exercises/cable-curl/0.jpg",
+    "/img/exercises/cable-curl/1.jpg"
+   ],
+   "name": "Cable Curl",
+   "source": "Standing Biceps Cable Curl",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Standing_Biceps_Cable_Curl"
+  },
+  "cable-fly": {
+   "images": [
+    "/img/exercises/cable-fly/0.jpg",
+    "/img/exercises/cable-fly/1.jpg"
+   ],
+   "name": "Cable Fly",
+   "source": "Cable Crossover",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Crossover"
+  },
+  "cable-hip-adduction": {
+   "images": [
+    "/img/exercises/cable-hip-adduction/0.jpg",
+    "/img/exercises/cable-hip-adduction/1.jpg"
+   ],
+   "name": "Cable Hip Adduction",
+   "source": "Cable Hip Adduction",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Hip_Adduction"
+  },
+  "cable-kickback": {
+   "images": [
+    "/img/exercises/cable-kickback/0.jpg",
+    "/img/exercises/cable-kickback/1.jpg"
+   ],
+   "name": "Cable Kickback",
+   "source": "One-Legged Cable Kickback",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/One-Legged_Cable_Kickback"
+  },
+  "close-grip-bench-press": {
+   "images": [
+    "/img/exercises/close-grip-bench-press/0.jpg",
+    "/img/exercises/close-grip-bench-press/1.jpg"
+   ],
+   "name": "Close-grip Bench Press",
+   "source": "Close-Grip Barbell Bench Press",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Close-Grip_Barbell_Bench_Press"
+  },
+  "dead-hang": {
+   "images": [
+    "/img/exercises/dead-hang/0.jpg",
+    "/img/exercises/dead-hang/1.jpg"
+   ],
+   "name": "Dead Hang",
+   "source": "One Handed Hang",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/One_Handed_Hang"
+  },
+  "dips": {
+   "images": [
+    "/img/exercises/dips/0.jpg",
+    "/img/exercises/dips/1.jpg"
+   ],
+   "name": "Dips",
+   "source": "Dips - Triceps Version",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dips_-_Triceps_Version"
+  },
+  "dumbbell-bench-press": {
+   "images": [
+    "/img/exercises/dumbbell-bench-press/0.jpg",
+    "/img/exercises/dumbbell-bench-press/1.jpg"
+   ],
+   "name": "Dumbbell Bench Press",
+   "source": "Dumbbell Bench Press",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Bench_Press"
+  },
+  "dumbbell-bicep-curl": {
+   "images": [
+    "/img/exercises/dumbbell-bicep-curl/0.jpg",
+    "/img/exercises/dumbbell-bicep-curl/1.jpg"
+   ],
+   "name": "Dumbbell Bicep Curl",
+   "source": "Dumbbell Bicep Curl",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Bicep_Curl"
+  },
+  "dumbbell-fly": {
+   "images": [
+    "/img/exercises/dumbbell-fly/0.jpg",
+    "/img/exercises/dumbbell-fly/1.jpg"
+   ],
+   "name": "Dumbbell Fly",
+   "source": "Dumbbell Flyes",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Flyes"
+  },
+  "dumbbell-shoulder-press": {
+   "images": [
+    "/img/exercises/dumbbell-shoulder-press/0.jpg",
+    "/img/exercises/dumbbell-shoulder-press/1.jpg"
+   ],
+   "name": "Dumbbell Shoulder Press",
+   "source": "Dumbbell Shoulder Press",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Shoulder_Press"
+  },
+  "face-pull": {
+   "images": [
+    "/img/exercises/face-pull/0.jpg",
+    "/img/exercises/face-pull/1.jpg"
+   ],
+   "name": "Face Pull",
+   "source": "Face Pull",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Face_Pull"
+  },
+  "face-pull-row": {
+   "images": [
+    "/img/exercises/face-pull-row/0.jpg",
+    "/img/exercises/face-pull-row/1.jpg"
+   ],
+   "name": "Face-pull Row",
+   "source": "Cable Rope Rear-Delt Rows",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Rope_Rear-Delt_Rows"
+  },
+  "farmer-s-carry": {
+   "images": [
+    "/img/exercises/farmer-s-carry/0.jpg",
+    "/img/exercises/farmer-s-carry/1.jpg"
+   ],
+   "name": "Farmer's Carry",
+   "source": "Farmer's Walk",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Farmers_Walk"
+  },
+  "front-squat": {
+   "images": [
+    "/img/exercises/front-squat/0.jpg",
+    "/img/exercises/front-squat/1.jpg"
+   ],
+   "name": "Front Squat",
+   "source": "Front Barbell Squat",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Front_Barbell_Squat"
+  },
+  "glute-bridge": {
+   "images": [
+    "/img/exercises/glute-bridge/0.jpg",
+    "/img/exercises/glute-bridge/1.jpg"
+   ],
+   "name": "Glute Bridge",
+   "source": "Butt Lift (Bridge)",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Butt_Lift_Bridge"
+  },
+  "hammer-curl": {
+   "images": [
+    "/img/exercises/hammer-curl/0.jpg",
+    "/img/exercises/hammer-curl/1.jpg"
+   ],
+   "name": "Hammer Curl",
+   "source": "Hammer Curls",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hammer_Curls"
+  },
+  "hanging-leg-raise": {
+   "images": [
+    "/img/exercises/hanging-leg-raise/0.jpg",
+    "/img/exercises/hanging-leg-raise/1.jpg"
+   ],
+   "name": "Hanging Leg Raise",
+   "source": "Hanging Leg Raise",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hanging_Leg_Raise"
+  },
+  "hip-adduction": {
+   "images": [
+    "/img/exercises/hip-adduction/0.jpg",
+    "/img/exercises/hip-adduction/1.jpg"
+   ],
+   "name": "Hip Adduction",
+   "source": "Thigh Adductor",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Thigh_Adductor"
+  },
+  "hip-thrust": {
+   "images": [
+    "/img/exercises/hip-thrust/0.jpg",
+    "/img/exercises/hip-thrust/1.jpg"
+   ],
+   "name": "Hip Thrust",
+   "source": "Barbell Hip Thrust",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Hip_Thrust"
+  },
+  "incline-dumbbell-press": {
+   "images": [
+    "/img/exercises/incline-dumbbell-press/0.jpg",
+    "/img/exercises/incline-dumbbell-press/1.jpg"
+   ],
+   "name": "Incline Dumbbell Press",
+   "source": "Incline Dumbbell Press",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Incline_Dumbbell_Press"
+  },
+  "lat-pulldown": {
+   "images": [
+    "/img/exercises/lat-pulldown/0.jpg",
+    "/img/exercises/lat-pulldown/1.jpg"
+   ],
+   "name": "Lat Pulldown",
+   "source": "Wide-Grip Lat Pulldown",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Wide-Grip_Lat_Pulldown"
+  },
+  "lateral-raise": {
+   "images": [
+    "/img/exercises/lateral-raise/0.jpg",
+    "/img/exercises/lateral-raise/1.jpg"
+   ],
+   "name": "Lateral Raise",
+   "source": "Side Lateral Raise",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Side_Lateral_Raise"
+  },
+  "leg-curl": {
+   "images": [
+    "/img/exercises/leg-curl/0.jpg",
+    "/img/exercises/leg-curl/1.jpg"
+   ],
+   "name": "Leg Curl",
+   "source": "Lying Leg Curls",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Lying_Leg_Curls"
+  },
+  "leg-extension": {
+   "images": [
+    "/img/exercises/leg-extension/0.jpg",
+    "/img/exercises/leg-extension/1.jpg"
+   ],
+   "name": "Leg Extension",
+   "source": "Leg Extensions",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Leg_Extensions"
+  },
+  "leg-press": {
+   "images": [
+    "/img/exercises/leg-press/0.jpg",
+    "/img/exercises/leg-press/1.jpg"
+   ],
+   "name": "Leg Press",
+   "source": "Leg Press",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Leg_Press"
+  },
+  "mountain-climber": {
+   "images": [
+    "/img/exercises/mountain-climber/0.jpg",
+    "/img/exercises/mountain-climber/1.jpg"
+   ],
+   "name": "Mountain Climber",
+   "source": "Mountain Climbers",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Mountain_Climbers"
+  },
+  "nordic-curl": {
+   "images": [
+    "/img/exercises/nordic-curl/0.jpg",
+    "/img/exercises/nordic-curl/1.jpg"
+   ],
+   "name": "Nordic Curl",
+   "source": "Floor Glute-Ham Raise",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Floor_Glute-Ham_Raise"
+  },
+  "overhead-press": {
+   "images": [
+    "/img/exercises/overhead-press/0.jpg",
+    "/img/exercises/overhead-press/1.jpg"
+   ],
+   "name": "Overhead Press",
+   "source": "Barbell Shoulder Press",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Shoulder_Press"
+  },
+  "overhead-triceps-extension": {
+   "images": [
+    "/img/exercises/overhead-triceps-extension/0.jpg",
+    "/img/exercises/overhead-triceps-extension/1.jpg"
+   ],
+   "name": "Overhead Triceps Extension",
+   "source": "Cable Rope Overhead Triceps Extension",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Rope_Overhead_Triceps_Extension"
+  },
+  "plank": {
+   "images": [
+    "/img/exercises/plank/0.jpg",
+    "/img/exercises/plank/1.jpg"
+   ],
+   "name": "Plank",
+   "source": "Plank",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Plank"
+  },
+  "preacher-curl": {
+   "images": [
+    "/img/exercises/preacher-curl/0.jpg",
+    "/img/exercises/preacher-curl/1.jpg"
+   ],
+   "name": "Preacher Curl",
+   "source": "Preacher Curl",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Preacher_Curl"
+  },
+  "pull-up": {
+   "images": [
+    "/img/exercises/pull-up/0.jpg",
+    "/img/exercises/pull-up/1.jpg"
+   ],
+   "name": "Pull-up",
+   "source": "Pullups",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Pullups"
+  },
+  "push-up": {
+   "images": [
+    "/img/exercises/push-up/0.jpg",
+    "/img/exercises/push-up/1.jpg"
+   ],
+   "name": "Push-up",
+   "source": "Pushups",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Pushups"
+  },
+  "rear-delt-fly": {
+   "images": [
+    "/img/exercises/rear-delt-fly/0.jpg",
+    "/img/exercises/rear-delt-fly/1.jpg"
+   ],
+   "name": "Rear Delt Fly",
+   "source": "Reverse Flyes",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Reverse_Flyes"
+  },
+  "romanian-deadlift": {
+   "images": [
+    "/img/exercises/romanian-deadlift/0.jpg",
+    "/img/exercises/romanian-deadlift/1.jpg"
+   ],
+   "name": "Romanian Deadlift",
+   "source": "Romanian Deadlift",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Romanian_Deadlift"
+  },
+  "russian-twist": {
+   "images": [
+    "/img/exercises/russian-twist/0.jpg",
+    "/img/exercises/russian-twist/1.jpg"
+   ],
+   "name": "Russian Twist",
+   "source": "Russian Twist",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Russian_Twist"
+  },
+  "seated-cable-row": {
+   "images": [
+    "/img/exercises/seated-cable-row/0.jpg",
+    "/img/exercises/seated-cable-row/1.jpg"
+   ],
+   "name": "Seated Cable Row",
+   "source": "Seated Cable Rows",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Cable_Rows"
+  },
+  "seated-calf-raise": {
+   "images": [
+    "/img/exercises/seated-calf-raise/0.jpg",
+    "/img/exercises/seated-calf-raise/1.jpg"
+   ],
+   "name": "Seated Calf Raise",
+   "source": "Seated Calf Raise",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Calf_Raise"
+  },
+  "side-plank": {
+   "images": [
+    "/img/exercises/side-plank/0.jpg",
+    "/img/exercises/side-plank/1.jpg"
+   ],
+   "name": "Side Plank",
+   "source": "Side Bridge",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Side_Bridge"
+  },
+  "single-arm-dumbbell-row": {
+   "images": [
+    "/img/exercises/single-arm-dumbbell-row/0.jpg",
+    "/img/exercises/single-arm-dumbbell-row/1.jpg"
+   ],
+   "name": "Single-arm Dumbbell Row",
+   "source": "One-Arm Dumbbell Row",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/One-Arm_Dumbbell_Row"
+  },
+  "skull-crusher": {
+   "images": [
+    "/img/exercises/skull-crusher/0.jpg",
+    "/img/exercises/skull-crusher/1.jpg"
+   ],
+   "name": "Skull Crusher",
+   "source": "EZ-Bar Skullcrusher",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/EZ-Bar_Skullcrusher"
+  },
+  "standing-calf-raise": {
+   "images": [
+    "/img/exercises/standing-calf-raise/0.jpg",
+    "/img/exercises/standing-calf-raise/1.jpg"
+   ],
+   "name": "Standing Calf Raise",
+   "source": "Standing Calf Raises",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Standing_Calf_Raises"
+  },
+  "triceps-pushdown": {
+   "images": [
+    "/img/exercises/triceps-pushdown/0.jpg",
+    "/img/exercises/triceps-pushdown/1.jpg"
+   ],
+   "name": "Triceps Pushdown",
+   "source": "Triceps Pushdown",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Triceps_Pushdown"
+  },
+  "walking-lunge": {
+   "images": [
+    "/img/exercises/walking-lunge/0.jpg",
+    "/img/exercises/walking-lunge/1.jpg"
+   ],
+   "name": "Walking Lunge",
+   "source": "Barbell Walking Lunge",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Walking_Lunge"
+  },
+  "wrist-curl": {
+   "images": [
+    "/img/exercises/wrist-curl/0.jpg",
+    "/img/exercises/wrist-curl/1.jpg"
+   ],
+   "name": "Wrist Curl",
+   "source": "Palms-Up Dumbbell Wrist Curl Over A Bench",
+   "sourceUrl": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench"
+  }
+ },
+ "license": "Exercise photos: free-exercise-db (public domain / The Unlicense). Anatomy plates: OpenStax Anatomy and Physiology via Wikimedia Commons (CC BY 4.0)."
+}

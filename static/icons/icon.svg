@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Fitter app icon">
+  <rect width="512" height="512" fill="#FFEB3B" />
+  <rect x="16" y="16" width="480" height="480" fill="none" stroke="#000" stroke-width="32" />
+  <g fill="#000">
+    <rect x="84" y="196" width="48" height="120" />
+    <rect x="132" y="164" width="56" height="184" />
+    <rect x="188" y="232" width="136" height="48" />
+    <rect x="324" y="164" width="56" height="184" />
+    <rect x="380" y="196" width="48" height="120" />
+  </g>
+</svg>

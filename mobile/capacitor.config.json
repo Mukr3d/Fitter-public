@@ -1,0 +1,13 @@
+{
+  "appId": "app.fitter.mobile",
+  "appName": "Fitter",
+  "webDir": "../static",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#FFEB3B"
+  }
+}

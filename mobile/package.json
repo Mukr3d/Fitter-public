@@ -1,0 +1,17 @@
+{
+  "name": "fitter-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fitter for Android (and iOS later). Same UI as the web app, files inside the app so offline works.",
+  "scripts": {
+    "sync": "cap sync",
+    "build:android": "cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+<resources>
+    <!-- Fitter brand colours: Neubrutalism yellow / black / red.
+         ic_launcher_background lives in values/ic_launcher_background.xml. -->
+    <color name="colorPrimary">#FFEB3B</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#FF5252</color>
+</resources>
